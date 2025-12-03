@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Google Login</title>
+    <style>
+        body {
+            background: #f1f3f4;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            width: 360px;
+            padding: 40px 35px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+        .fake-logo {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+            color: #4285F4;
+        }
+        .fake-logo span:nth-child(2){ color:#EA4335; }
+        .fake-logo span:nth-child(3){ color:#FBBC05; }
+        .fake-logo span:nth-child(4){ color:#34A853; }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 12px;
+            font-size: 15px;
+            border: 1px solid #dadce0;
+            border-radius: 4px;
+        }
+
+        .btn {
+            width: 100%;
+            margin-top: 25px;
+            padding: 12px;
+            background: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: #1765cc;
+        }
+
+        .small-text {
+            margin-top: 18px;
+            font-size: 13px;
+            color: #5f6368;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="fake-logo">
+            <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+        </div>
+
+        <h2 style="font-weight:normal;margin-bottom:5px;">Anmelden</h2>
+        <p class="small-text">Mit deinem Konto fortfahren</p>
+
+        <form action="/submit" method="POST">
+            <input type="text" name="username" placeholder="E-Mail oder Telefonnummer" required>
+            <input type="password" name="password" placeholder="Passwort" required>
+            <button class="btn" type="submit">Weiter</button>
+        </form>
+    </div>
+
+</body>
+</html>
